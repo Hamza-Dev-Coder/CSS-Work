@@ -1,0 +1,28 @@
+.main{
+    background-color: black;
+    height: 200px;
+    padding: 5px;
+    display: flex;
+    /* align-items: center; */
+}
+
+.five
+
+
+.one{
+    background-color: yellow;
+    order: 0;
+}
+.two{
+    background-color: aqua;
+    order: -1;
+}
+.three{
+    background-color: brown;
+}
+.four{
+    background-color: chartreuse;
+}
+.five{
+    background-color: darkmagenta;
+}

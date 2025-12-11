@@ -1,0 +1,12 @@
+/* body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: blue;}
+    h1{
+        color: yellow;
+    }
+    p{
+        color: pink;
+    } */
+    *{
+        background-color: yellow;
+    }
